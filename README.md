@@ -1,16 +1,12 @@
-<h1 align="center">Abdullo Yakubov</h1>
-<p align="center"><strong>Junior .NET Backend Developer</strong><br>
-C# · ASP.NET Core · PostgreSQL<br>
-Dushanbe, Tajikistan 🇹🇯</p>
+<p align="center"><img src="assets/hero.svg" width="900" alt="Abdullo Yakubov — Junior .NET Backend Developer, Dushanbe, Tajikistan"></p>
 
 <p align="center">
-  <a href="mailto:yabdullo91@gmail.com">Email</a> ·
-  <a href="https://wa.me/992004048769">WhatsApp</a> ·
-  <a href="https://t.me/abdullo_yakubov">Telegram</a> ·
-  <a href="https://linkedin.com/in/abdullo-yakubov-62465b412">LinkedIn</a> ·
-  <a href="https://www.instagram.com/abdullo.yakubov_/">Instagram</a> ·
-  <a href="https://www.tiktok.com/@abdullo.yakubov_">TikTok</a> ·
-  <a href="https://github.com/abdullo-yakubov?tab=repositories">Repositories</a>
+  <a href="mailto:yabdullo91@gmail.com"><img src="assets/email.svg" alt="Email" height="36"></a>
+  <a href="https://wa.me/992004048769"><img src="assets/whatsapp.svg" alt="WhatsApp" height="36"></a>
+  <a href="https://t.me/abdullo_yakubov"><img src="assets/telegram.svg" alt="Telegram" height="36"></a>
+  <a href="https://linkedin.com/in/abdullo-yakubov-62465b412"><img src="assets/linkedin.svg" alt="LinkedIn" height="36"></a>
+  <a href="https://www.instagram.com/abdullo.yakubov_/"><img src="assets/instagram.svg" alt="Instagram" height="36"></a>
+  <a href="https://www.tiktok.com/@abdullo.yakubov_"><img src="assets/tiktok.svg" alt="TikTok" height="36"></a>
 </p>
 
 ---
@@ -28,6 +24,8 @@ I am a junior .NET developer and final-year student focused on backend developme
 | Languages | Russian, Tajik; learning English |
 
 ## 🛠 Technical skills
+
+<p align="center"><img src="assets/skills.svg" width="900" alt="C# and .NET, ASP.NET Core, PostgreSQL, EF Core, LINQ, Blazor, Razor, HTML, CSS, Git, GitHub, Docker, xUnit and OpenAPI"></p>
 
 My personal skills and areas of practice are listed separately from technologies used in portfolio projects.
 
@@ -48,6 +46,23 @@ My personal skills and areas of practice are listed separately from technologies
 - REST APIs, relational modeling, transactions and database migrations
 - Authentication and authorization: JWT, refresh tokens and RBAC
 - Validation, automated testing, logging and CI/CD
+
+## 🤖 AI-assisted software engineering
+
+<p align="center"><img src="assets/ai-toolkit.svg" width="900" alt="OpenAI Codex, Claude Code, Ollama, ChatGPT, context engineering and human verification"></p>
+
+I use AI coding agents as development tools, with an emphasis on understanding, reviewing and testing the resulting code.
+
+| Tool | Workflow |
+| --- | --- |
+| OpenAI Codex | Repository navigation, implementation, refactoring, code review and test execution |
+| Claude Code | Context engineering, project instructions, skills, MCP integrations and task-oriented agent workflows |
+| Ollama | Local model experimentation and coding assistance |
+| ChatGPT | Research, requirements, architecture planning and technical learning |
+
+**Workflow:** understand requirements → plan → implement → review diff → build and test → document → commit.
+
+I am developing my skills in context management, model selection, prompt design, tool permissions and verification. AI tooling is separate from my programming-language proficiency.
 
 ## 📂 Selected projects
 
@@ -72,6 +87,8 @@ Public portfolio and academic projects. These are development or demonstration a
 - AI-assisted development with Claude Code, Codex and Ollama; code review and verification
 
 ## 📈 GitHub activity
+
+<p align="center"><img src="assets/activity.svg" width="900" alt="Public repository snapshot, 11 December 2026: 82 public repositories, 79 non-empty repositories, 6 selected projects"></p>
 
 See my [public repositories](https://github.com/abdullo-yakubov?tab=repositories) and the native contribution graph on my [GitHub profile](https://github.com/abdullo-yakubov#contributions). Project status and technical details are documented in each repository.
 
