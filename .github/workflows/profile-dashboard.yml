@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'scripts/update_dashboard.py'
+      - 'scripts/**'
       - '.github/workflows/profile-dashboard.yml'
 
 permissions:
@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Test dashboard generator
+        run: python3 -m unittest discover -s scripts -p 'test_*.py' -v
       - name: Generate dashboard
         env:
           GH_TOKEN: ${{ github.token }}
@@ -31,7 +33,7 @@ jobs:
           python3 scripts/update_dashboard.py
       - name: Publish changed graphics
         run: |
-          git add assets/activity.svg assets/contributions.svg assets/commits.svg assets/popular.svg
+          git add assets/activity.svg assets/contributions.svg assets/popular.svg
           if git diff --cached --quiet; then
             echo "No changes to publish"
             exit 0
