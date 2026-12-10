@@ -62,7 +62,7 @@ I use AI coding agents as development tools, with an emphasis on understanding, 
 
 **Workflow:** understand requirements → plan → implement → review diff → build and test → document → commit.
 
-I am developing my skills in context management, model selection, prompt design, tool permissions and verification. AI tooling is separate from my programming-language proficiency.
+I am developing my skills in context management, model selection, prompt design, tool permissions and verification. AI tooling is separate from my programming-language proficiency. Claude Code brand glyph sourced from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/claudecode.svg).
 
 ## 📂 Selected projects
 
@@ -70,6 +70,8 @@ Public portfolio and academic projects. These are development or demonstration a
 
 | Project | Overview | My focus |
 | --- | --- | --- |
+| **[FAIZA Distribution Company](https://github.com/abdullo-yakubov/Faiza-Distribution-Company)** | Flagship diploma project: financial and enterprise management, cash operations, inventory, sales and logistics. Academic system, not official company software. | .NET, ASP.NET Core, EF Core, PostgreSQL, business logic |
+| **[NUR](https://github.com/abdullo-yakubov/NUR)** | Personal educational platform; currently in development, initial publication pending. | Application design and AI-assisted engineering |
 | **[DentalLocal](https://github.com/abdullo-yakubov/dental-system)** | Dental practice application: patients, visits, treatment plans, payments and odontograms. | .NET, Blazor, EF Core, PostgreSQL |
 | **[Gullola](https://github.com/abdullo-yakubov/Gullola)** | Flower e-commerce platform with catalog, cart, orders and multilingual interface. | ASP.NET Core, database and API design |
 | **[AutoMaster CRM](https://github.com/abdullo-yakubov/automaster-crm)** | Automotive service management: customers, vehicles, work orders and bookings. | C#, ASP.NET Core, PostgreSQL |
@@ -90,12 +92,11 @@ Public portfolio and academic projects. These are development or demonstration a
 
 <p align="center"><img src="assets/activity.svg" width="900" alt="GitHub engineering metrics: public repositories, stars, commit contributions, pull requests, reviews and issues"></p>
 <p align="center"><img src="assets/contributions.svg" width="900" alt="GitHub contribution calendar, last 365 days"></p>
-<p align="center"><img src="assets/commits.svg" width="900" alt="Daily commit contributions, last 90 days"></p>
 <p align="center"><img src="assets/popular.svg" width="900" alt="Public repositories ranked by stars"></p>
 
 [Dashboard automation](https://github.com/abdullo-yakubov/abdullo-yakubov/actions/workflows/profile-dashboard.yml) · [All repositories](https://github.com/abdullo-yakubov?tab=repositories) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3Aabdullo-yakubov)
 
-Metrics are generated from GitHub API data daily (08:23 Asia/Dushanbe, subject to Actions scheduling). The graphics are stored in this repository; the contribution calendar includes more than commits, and only GitHub-qualified commit contributions appear in the commit chart. Automated dashboard updates are authored by the GitHub Actions bot, not by me.
+Metrics are generated from GitHub API data daily (08:23 Asia/Dushanbe, subject to Actions scheduling). The graphics are stored in this repository; the contribution calendar includes more than commits. Automated dashboard updates are authored by the GitHub Actions bot, not by me.
 
 ## 🤝 Contact
 
