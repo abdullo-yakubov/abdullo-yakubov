@@ -5,9 +5,7 @@ import json
 import os
 from pathlib import Path
 import urllib.request
-import urllib.parse
 import xml.etree.ElementTree as ET
-from collections import defaultdict
 
 USER = "abdullo-yakubov"
 ROOT = Path(__file__).resolve().parents[1] / "assets"
@@ -68,7 +66,7 @@ def overview(c, repos):
     for i,(n,label) in enumerate(metrics):
         x,y = 24+(i%3)*289,52+(i//3)*90
         parts += [rect(x,y,275,79,"#14253c",10,"#304967"),text(x+16,y+36,f"{n:,}",29,"#fff",700),text(x+16,y+60,label,13,"#b7cce4")]
-    return svg(258,"GITHUB ENGINEERING OVERVIEW","".join(parts),"Public repositories (current) • Contribution counts: rolling 365 days • GitHub API")
+    return svg(258,"GITHUB ENGINEERING OVERVIEW","".join(parts),f"Updated {TODAY.date().isoformat()} UTC • Public repositories and stars: current • Contributions: rolling 365 days")
 
 def calendar(c):
     cal=c["contributionCalendar"]
@@ -78,7 +76,13 @@ def calendar(c):
     max_count=max((d["contributionCount"] for w in weeks for d in w["contributionDays"]),default=0)
     colors=["#22344d","#244f83","#306db0","#468fdd","#83c4ff"]
     parts=[text(25,61,f'{cal["totalContributions"]:,} contributions in the last 365 days',14)]
+    last_month = None
     for j,week in enumerate(weeks):
+        first_day = dt.date.fromisoformat(week["contributionDays"][0]["date"]) if week["contributionDays"] else None
+        if first_day and first_day.month != last_month:
+            if j <= 50:
+                parts.append(text(65+j*15, 73, first_day.strftime("%b"), 10, "#b7cce4"))
+            last_month = first_day.month
         for d in week["contributionDays"]:
             day=dt.date.fromisoformat(d["date"])
             value=d["contributionCount"]
@@ -93,33 +97,8 @@ def calendar(c):
     parts.append(text(835,207,"More",10,"#b7cce4"))
     return svg(245,"CONTRIBUTION CALENDAR","".join(parts),"GitHub contribution calendar • Includes contribution types beyond commits")
 
-def commit_graph(c):
-    daily=defaultdict(int)
-    for item in c["commitContributionsByRepository"]:
-        conn=item["contributions"]
-        if conn["pageInfo"]["hasNextPage"]:
-            raise ValueError("Commit contribution result truncated")
-        for node in conn["nodes"]:
-            daily[node["occurredAt"][:10]]+=node["commitCount"]
-    if sum(daily.values()) != c["totalCommitContributions"]:
-        raise ValueError("Commit totals do not reconcile; refusing to publish an incomplete chart")
-    dates=[(TODAY.date()-dt.timedelta(days=89-i)).isoformat() for i in range(90)]
-    counts=[daily[d] for d in dates]
-    mx=max(1,max(counts))
-    x0,y0,w,h=45,208,810,125
-    parts=[text(25,60,f"{sum(counts):,} commit contributions • {sum(v>0 for v in counts)} active days",14)]
-    for i in range(4):
-        y=y0-i*h/3
-        parts.append(f'<path d="M{x0} {y}H{x0+w}" stroke="#304967" stroke-dasharray="4 4"/>')
-    for i,(day,n) in enumerate(zip(dates,counts)):
-        x=x0+i*w/90
-        bh=h*n/mx
-        parts.append(f'<g><title>{day}: {n} commit contributions</title>{rect(round(x,2),round(y0-bh,2),7,round(bh,2),"#60a5fa",2)}</g>')
-    parts.extend([text(x0,229,dates[0],11,"#b7cce4"),text(782,229,dates[-1],11,"#b7cce4")])
-    return svg(265,"DAILY COMMIT CONTRIBUTIONS · 90 DAYS","".join(parts),"GitHub-qualified commit contributions; not all Git pushes • No simulated activity")
-
 def popular(repos):
-    eligible=[r for r in repos if not r["fork"] and not r["archived"] and r["name"].lower()!=USER.lower()]
+    eligible=[r for r in repos if not r["private"] and not r["fork"] and not r["archived"] and r["name"].lower()!=USER.lower()]
     ranked=sorted(eligible,key=lambda r:(-r["stargazers_count"],-r["forks_count"],r["name"].lower()))[:5]
     parts=[]
     for i,r in enumerate(ranked):
@@ -128,7 +107,7 @@ def popular(repos):
                       text(550,y+25,r["language"] or "—",13,"#b7cce4"),
                       text(700,y+25,f'Stars {r["stargazers_count"]}',13,ACCENT),
                       text(790,y+25,f'Forks {r["forks_count"]}',13,ACCENT)])
-    return svg(325,"PUBLIC REPOSITORIES · BY STARS","".join(parts),"Owned, non-fork, non-archived repositories • Ties: forks, then name")
+    return svg(325,"PUBLIC REPOSITORIES · BY STARS","".join(parts),"Public owned repositories (excluding forks, archives and profile) • Ties: forks, then name")
 
 def main():
     annual=graphql("""query($login:String!,$from:DateTime!,$to:DateTime!){
@@ -136,21 +115,16 @@ def main():
       totalCommitContributions totalPullRequestContributions totalPullRequestReviewContributions totalIssueContributions
       contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}
       }}}""",time_range(365))
-    recent=graphql("""query($login:String!,$from:DateTime!,$to:DateTime!){
-      user(login:$login){contributionsCollection(from:$from,to:$to){
-      totalCommitContributions commitContributionsByRepository(maxRepositories:100){
-      contributions(first:100){pageInfo{hasNextPage} nodes{occurredAt commitCount}}
-      }}}}""",time_range(90))
     repos=get_repositories()
     # Build and validate all cards before overwriting any previous output.
     cards={"activity.svg":overview(annual,repos),"contributions.svg":calendar(annual),
-           "commits.svg":commit_graph(recent),"popular.svg":popular(repos)}
+           "popular.svg":popular(repos)}
     for content in cards.values():
         ET.fromstring(content)
     ROOT.mkdir(exist_ok=True)
     for name,content in cards.items():
         (ROOT/name).write_text(content,encoding="utf-8")
-    print("Generated four SVGs from GitHub API data.")
+    print("Generated three SVGs from GitHub API data.")
 
 if __name__=="__main__":
     main()
