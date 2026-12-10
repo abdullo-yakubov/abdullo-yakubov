@@ -5,8 +5,11 @@ Dushanbe, Tajikistan 🇹🇯</p>
 
 <p align="center">
   <a href="mailto:yabdullo91@gmail.com">Email</a> ·
+  <a href="https://wa.me/992004048769">WhatsApp</a> ·
   <a href="https://t.me/abdullo_yakubov">Telegram</a> ·
   <a href="https://linkedin.com/in/abdullo-yakubov-62465b412">LinkedIn</a> ·
+  <a href="https://www.instagram.com/abdullo.yakubov_/">Instagram</a> ·
+  <a href="https://www.tiktok.com/@abdullo.yakubov_">TikTok</a> ·
   <a href="https://github.com/abdullo-yakubov?tab=repositories">Repositories</a>
 </p>
 
@@ -74,9 +77,15 @@ See my [public repositories](https://github.com/abdullo-yakubov?tab=repositories
 
 ## 🤝 Contact
 
-- [Email](mailto:yabdullo91@gmail.com)
-- [Telegram](https://t.me/abdullo_yakubov)
-- [LinkedIn](https://linkedin.com/in/abdullo-yakubov-62465b412)
+| Platform | Contact |
+| --- | --- |
+| Primary email | [yabdullo91@gmail.com](mailto:yabdullo91@gmail.com) |
+| Secondary email | [abdulloyakubov8@gmail.com](mailto:abdulloyakubov8@gmail.com) |
+| WhatsApp | [Message me](https://wa.me/992004048769) |
+| Telegram | [@abdullo_yakubov](https://t.me/abdullo_yakubov) |
+| LinkedIn | [Abdullo Yakubov](https://linkedin.com/in/abdullo-yakubov-62465b412) |
+| Instagram | [@abdullo.yakubov_](https://www.instagram.com/abdullo.yakubov_/) |
+| TikTok | [@abdullo.yakubov_](https://www.tiktok.com/@abdullo.yakubov_) |
 
 ---
 
