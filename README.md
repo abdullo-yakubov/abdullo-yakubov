@@ -86,11 +86,16 @@ Public portfolio and academic projects. These are development or demonstration a
 - Python and Go fundamentals
 - AI-assisted development with Claude Code, Codex and Ollama; code review and verification
 
-## 📈 GitHub activity
+## 📈 GitHub engineering dashboard
 
-<p align="center"><img src="assets/activity.svg" width="900" alt="Public repository snapshot, 11 December 2026: 82 public repositories, 79 non-empty repositories, 6 selected projects"></p>
+<p align="center"><img src="assets/activity.svg" width="900" alt="GitHub engineering metrics: public repositories, stars, commit contributions, pull requests, reviews and issues"></p>
+<p align="center"><img src="assets/contributions.svg" width="900" alt="GitHub contribution calendar, last 365 days"></p>
+<p align="center"><img src="assets/commits.svg" width="900" alt="Daily commit contributions, last 90 days"></p>
+<p align="center"><img src="assets/popular.svg" width="900" alt="Public repositories ranked by stars"></p>
 
-See my [public repositories](https://github.com/abdullo-yakubov?tab=repositories) and the native contribution graph on my [GitHub profile](https://github.com/abdullo-yakubov#contributions). Project status and technical details are documented in each repository.
+[Dashboard automation](https://github.com/abdullo-yakubov/abdullo-yakubov/actions/workflows/profile-dashboard.yml) · [All repositories](https://github.com/abdullo-yakubov?tab=repositories) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3Aabdullo-yakubov)
+
+Metrics are generated from GitHub API data daily (08:23 Asia/Dushanbe, subject to Actions scheduling). The graphics are stored in this repository; the contribution calendar includes more than commits, and only GitHub-qualified commit contributions appear in the commit chart. Automated dashboard updates are authored by the GitHub Actions bot, not by me.
 
 ## 🤝 Contact
 
