@@ -53,11 +53,7 @@ I use Codex, Claude Code, Ollama and ChatGPT as engineering tools, not as substi
 
 Academic enterprise management system for cash operations, accounting, treasury, inventory, sales and logistics. My focus is the .NET backend, financial business rules, PostgreSQL, access control and automated verification. This is a diploma project, not an official company deployment.
 
-<p align="center">
-  <a href="https://github.com/abdullo-yakubov/Faiza-Distribution-Company/blob/main/docs/screenshots/dashboard.png"><img src="https://raw.githubusercontent.com/abdullo-yakubov/Faiza-Distribution-Company/main/docs/screenshots/dashboard.png" alt="FAIZA dashboard with synthetic demonstration data" width="780"></a>
-</p>
-
-[Source](https://github.com/abdullo-yakubov/Faiza-Distribution-Company) · [Dashboard screenshot](https://github.com/abdullo-yakubov/Faiza-Distribution-Company/blob/main/docs/screenshots/dashboard.png) · [Architecture](https://github.com/abdullo-yakubov/Faiza-Distribution-Company/blob/main/docs/architecture/ARCHITECTURE.md) · [CI runs](https://github.com/abdullo-yakubov/Faiza-Distribution-Company/actions)
+[Source](https://github.com/abdullo-yakubov/Faiza-Distribution-Company) · [Architecture](https://github.com/abdullo-yakubov/Faiza-Distribution-Company/blob/main/docs/architecture/ARCHITECTURE.md) · [CI runs](https://github.com/abdullo-yakubov/Faiza-Distribution-Company/actions)
 
 ### Next project — [NUR](https://github.com/abdullo-yakubov/NUR)
 
@@ -88,7 +84,6 @@ These are academic and portfolio projects, not production-readiness claims. Proj
 
 <p align="center"><img src="assets/activity.svg" width="900" alt="GitHub engineering metrics: public repositories, stars, commit contributions, pull requests, reviews and issues"></p>
 <p align="center"><img src="assets/contributions.svg" width="900" alt="GitHub contribution calendar, last 365 days"></p>
-<p align="center"><img src="assets/popular.svg" width="900" alt="Public repositories ranked by stars"></p>
 
 [Dashboard automation](https://github.com/abdullo-yakubov/abdullo-yakubov/actions/workflows/profile-dashboard.yml) · [All repositories](https://github.com/abdullo-yakubov?tab=repositories) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3Aabdullo-yakubov)
 
